@@ -1,0 +1,48 @@
+{
+  "trial_balance": {
+    "total_debits": 54020.0,
+    "total_credits": 43600.0,
+    "net_diff": 10420.0,
+    "balanced": false
+  },
+  "duplicate_debit_invoices": {
+    "INV-8841": [
+      "JE-1002",
+      "JE-1007"
+    ]
+  },
+  "missing_metadata": [
+    "JE-1005"
+  ],
+  "high_risk_entries": [
+    "JE-1002",
+    "JE-1005",
+    "JE-1006",
+    "JE-1007",
+    "JE-1008",
+    "JE-1009",
+    "JE-1012"
+  ],
+  "over_budget": [
+    {
+      "journal_id": "JE-1001",
+      "variance_eur": 200.0
+    },
+    {
+      "journal_id": "JE-1002",
+      "variance_eur": 1500.0
+    },
+    {
+      "journal_id": "JE-1007",
+      "variance_eur": 1500.0
+    },
+    {
+      "journal_id": "JE-1008",
+      "variance_eur": 9500.0
+    },
+    {
+      "journal_id": "JE-1010",
+      "variance_eur": 7400.0
+    }
+  ]
+}
